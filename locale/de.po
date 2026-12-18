@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport _ enigma2-plugin by mx3L\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:25+0100\n"
 "PO-Revision-Date: 2026-10-02 20:30+0200\n"
 "Last-Translator: Mr.Servo <mrservo via GitHub.com>\n"
 "Language-Team: OpenSPA <openspa.info>\n"
@@ -395,7 +395,7 @@ msgstr "Überlappende Zeiten korrigieren"
 msgid "Font color (Bold)"
 msgstr "Schriftfarbe (Fett)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "Schriftfarbe (Kursiv)"
 
 msgid "Font color (Regular)"
@@ -452,6 +452,9 @@ msgstr "Gestdown: zu viele Anfragen, in einer Minute erneut versuchen"
 
 msgid "Greek"
 msgstr "Griechisch"
+
+msgid "Group of encodings tried when loading a subtitles file."
+msgstr "Gruppe der Zeichenkodierungen, die beim Laden einer Untertiteldatei probiert werden."
 
 #, python-format
 msgid "Hearing impaired notes: %d"
@@ -993,6 +996,9 @@ msgstr "SubSource hat den API-Schlüssel abgelehnt"
 
 msgid "SubSource requires an API key"
 msgstr "SubSource benötigt einen API-Schlüssel"
+
+msgid "SubsSupport"
+msgstr ""
 
 msgid "SubsSupport DVB player"
 msgstr "SubsSupport DVB-Player"

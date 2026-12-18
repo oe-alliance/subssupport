@@ -1,5 +1,6 @@
 <setupxml>
-	<setup key="SubsSupportGeneral" title="SubsSupport - General settings" showOpenWebif="1">
+	<setup key="SubsSupport" title="SubsSupport" showOpenWebif="1">
+		<item level="0" text="General settings" />
 		<item level="0" text="Pause video on opening subtitles menu">config.plugins.subtitlesSupport.pauseVideoOnSubtitlesMenu</item>
 		<item level="0" text="Encoding" description="Group of encodings tried when loading a subtitles file.">config.plugins.subtitlesSupport.encodingsGroup</item>
 		<item level="0" text="Settings TMDB data Path">config.plugins.subtitlesSupport.settingsTMDBDataPath</item>
@@ -8,8 +9,7 @@
 		<item level="2" text="Player delay">config.plugins.subtitlesSupport.engine.expert.playerDelay</item>
 		<item level="2" text="Refresh delay">config.plugins.subtitlesSupport.engine.expert.refreshDelay</item>
 		<item level="2" text="PTS check delay">config.plugins.subtitlesSupport.engine.expert.ptsDelayCheck</item>
-	</setup>
-	<setup key="SubsSupportExternal" title="SubsSupport - External subtitles settings" showOpenWebif="1">
+		<item level="0" text="External subtitles settings" />
 		<item level="0" text="Font type (Regular)">config.plugins.subtitlesSupport.external.font.regular.type</item>
 		<item level="0" text="Font color (Regular)">config.plugins.subtitlesSupport.external.font.regular.color</item>
 		<item level="0" text="Font transparency (Regular)">config.plugins.subtitlesSupport.external.font.regular.alpha</item>
@@ -46,8 +46,7 @@
 			<item level="0" text="Translate from" indent="1">config.plugins.subtitlesSupport.external.translate.source</item>
 			<item level="0" text="Translate to" indent="1">config.plugins.subtitlesSupport.external.translate.target</item>
 		</if>
-	</setup>
-	<setup key="SubsSupportSearch" title="SubsSupport - Search settings" showOpenWebif="1">
+		<item level="0" text="Search settings" />
 		<item level="0" text="Manual search">config.plugins.subtitlesSupport.search.manualSearch</item>
 		<item level="0" text="Enable title suggestions">config.plugins.subtitlesSupport.search.suggestions.enabled</item>
 		<if conditional="config.plugins.subtitlesSupport.search.suggestions.enabled.value">
@@ -74,15 +73,13 @@
 			<item level="0" text="Remove action" indent="1">config.plugins.subtitlesSupport.search.downloadHistory.removeAction</item>
 			<item level="0" text="Ask on remove action" indent="1">config.plugins.subtitlesSupport.search.downloadHistory.removeActionAsk</item>
 		</if>
-	</setup>
-	<setup key="SubsSupportCleanup" title="SubsSupport - Clean up subtitles" showOpenWebif="1">
+		<item level="0" text="Clean up subtitles" />
 		<item level="0" text="Remove hearing impaired notes" description="Removes [descriptions] and (sounds) and lines with only music notes.">config.plugins.subtitlesSupport.cleanup.hearingImpaired</item>
 		<item level="0" text="Remove speaker names" description="Removes names in capitals at the start of a line, e.g. 'JOHN:'.">config.plugins.subtitlesSupport.cleanup.speakers</item>
 		<item level="0" text="Remove formatting tags" description="Removes italic, bold, color and position tags.">config.plugins.subtitlesSupport.cleanup.tags</item>
 		<item level="0" text="Remove advertising lines" description="Removes web addresses and credit lines of subtitle sites and translators.">config.plugins.subtitlesSupport.cleanup.ads</item>
 		<item level="0" text="Fix overlapping times" description="Ends a subtitle when the next one starts, subtitles starting at the same time are merged.">config.plugins.subtitlesSupport.cleanup.overlaps</item>
-	</setup>
-	<setup key="SubsSupportDVB" title="SubsSupport - DVB player settings" showOpenWebif="1">
+		<item level="0" text="DVB player settings" />
 		<item level="0" text="Auto sync to current event">config.plugins.subsSupport.dvb.autoSync</item>
 		<item level="0" text="Use the saved delay of the event or channel" description="Key 6 in the DVB player saves the delay, key 5 applies it again.">config.plugins.subsSupport.dvb.savedDelay</item>
 		<item level="0" text="Try to correct FPS drift with FPS ratio" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio">config.plugins.subsSupport.dvb.fpsDriftEnable</item>

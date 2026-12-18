@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BH_SubsSupport\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:25+0100\n"
 "PO-Revision-Date: 2017-06-16 08:43+0300\n"
 "Last-Translator: Vytenis P. <vyteniui@gmail.com>\n"
 "Language-Team: Vytenis P. <vyteniui@edlonta.lt>\n"
@@ -393,7 +393,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "Šrifto spalva (paryškintas)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "Šrifto spalva (kursyvas)"
 
 msgid "Font color (Regular)"
@@ -449,6 +449,9 @@ msgid "Gestdown: too many requests, try again in a minute"
 msgstr ""
 
 msgid "Greek"
+msgstr ""
+
+msgid "Group of encodings tried when loading a subtitles file."
 msgstr ""
 
 #, python-format
@@ -988,6 +991,9 @@ msgid "SubSource API key rejected"
 msgstr ""
 
 msgid "SubSource requires an API key"
+msgstr ""
+
+msgid "SubsSupport"
 msgstr ""
 
 msgid "SubsSupport DVB player"

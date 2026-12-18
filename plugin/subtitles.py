@@ -2591,7 +2591,7 @@ class SubsSetupExternal(BaseMenuScreen):
         configList.append(getConfigListEntry(_("Font color (Regular)"), externalSettings.font.regular.color))
         configList.append(getConfigListEntry(_("Font transparency (Regular)"), externalSettings.font.regular.alpha))
         configList.append(getConfigListEntry(_("Font type (Italic)"), externalSettings.font.italic.type))
-        configList.append(getConfigListEntry(_("Font color (Italic"), externalSettings.font.italic.color))
+        configList.append(getConfigListEntry(_("Font color (Italic)"), externalSettings.font.italic.color))
         configList.append(getConfigListEntry(_("Font transparency (Italic)"), externalSettings.font.italic.alpha))
         configList.append(getConfigListEntry(_("Font type (Bold)"), externalSettings.font.bold.type))
         configList.append(getConfigListEntry(_("Font color (Bold)"), externalSettings.font.bold.color))

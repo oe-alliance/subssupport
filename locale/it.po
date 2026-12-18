@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport _ enigma2-plugin by mx3L\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:25+0100\n"
 "PO-Revision-Date: 2018-05-30 11:50+0200\n"
 "Last-Translator: Massimo Bambi <maxbambi@libero.it>\n"
 "Language-Team: thawtes <thawtes@gmail.com>\n"
@@ -393,7 +393,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "Colore del testo (Grassetto)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "Colore del testo (Corsivo)"
 
 msgid "Font color (Regular)"
@@ -449,6 +449,9 @@ msgid "Gestdown: too many requests, try again in a minute"
 msgstr ""
 
 msgid "Greek"
+msgstr ""
+
+msgid "Group of encodings tried when loading a subtitles file."
 msgstr ""
 
 #, python-format
@@ -991,6 +994,9 @@ msgid "SubSource API key rejected"
 msgstr ""
 
 msgid "SubSource requires an API key"
+msgstr ""
+
+msgid "SubsSupport"
 msgstr ""
 
 msgid "SubsSupport DVB player"

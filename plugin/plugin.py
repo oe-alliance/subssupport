@@ -66,12 +66,9 @@ class SubsSupportSettings(Screen):
 
     def layoutFinished(self):
         self["menuList"].setList([
-            (_("General settings"), "general"),
-            (_("External subtitles settings"), "external"),
+            (_("Settings"), "settings"),
             (_("Embedded subtitles settings"), "embedded"),
-            (_("Search settings"), "search"),
-            (_("Clean up subtitles"), "cleanup"),
-            (_("DVB player settings"), "dvb")])
+            (_("Search settings"), "search")])
 
     def confirmSelection(self):
         selection = self["menuList"].getCurrent()[1]
@@ -80,8 +77,7 @@ class SubsSupportSettings(Screen):
         elif selection == "embedded":
             self.session.open(Setup, "Subtitle")
         else:
-            setupKey = {"general": "SubsSupportGeneral", "external": "SubsSupportExternal", "cleanup": "SubsSupportCleanup", "dvb": "SubsSupportDVB"}[selection]
-            self.session.open(Setup, setupKey, plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
+            self.session.open(Setup, "SubsSupport", plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
 
 
 def Plugins(**kwargs):

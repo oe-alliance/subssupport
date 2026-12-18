@@ -9,4 +9,5 @@ for fileName in argv[1:]:
         strings.update(x for x in (element.get("title"), element.get("text"), element.get("description")) if x and x.strip())
 for text in sorted(strings):
     text = text.replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", "\\n")
-    print("\nmsgid \"%s\"\nmsgstr \"\"" % text)
+    flag = "#, python-format\n" if "%s" in text else ""
+    print("\n%smsgid \"%s\"\nmsgstr \"\"" % (flag, text))

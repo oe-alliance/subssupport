@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Enigma2 Arab translation for SubsSupport Plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:25+0100\n"
 "PO-Revision-Date: 2018-11-09 18:31+0000\n"
 "Last-Translator: mosad <abo-mishal@hotmail.com>\n"
 "Language-Team: mosad\n"
@@ -392,7 +392,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "لون الخط (العريض)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "لون الخط (المائل)"
 
 msgid "Font color (Regular)"
@@ -449,6 +449,9 @@ msgstr ""
 
 msgid "Greek"
 msgstr "اليونان"
+
+msgid "Group of encodings tried when loading a subtitles file."
+msgstr ""
 
 #, python-format
 msgid "Hearing impaired notes: %d"
@@ -987,6 +990,9 @@ msgid "SubSource API key rejected"
 msgstr ""
 
 msgid "SubSource requires an API key"
+msgstr ""
+
+msgid "SubsSupport"
 msgstr ""
 
 msgid "SubsSupport DVB player"

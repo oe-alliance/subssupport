@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:25+0100\n"
 "PO-Revision-Date: 2014-04-06 19:28+0100\n"
 "Last-Translator: mx3L <mxfitsat@gmail.com>\n"
 "Language-Team: mx3L, Vlad Kuzba <mxfitsat@gmail.com>\n"
@@ -395,7 +395,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr ""
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr ""
 
 msgid "Font color (Regular)"
@@ -452,6 +452,9 @@ msgstr ""
 
 msgid "Greek"
 msgstr "Řečtina"
+
+msgid "Group of encodings tried when loading a subtitles file."
+msgstr ""
 
 #, python-format
 msgid "Hearing impaired notes: %d"
@@ -990,6 +993,9 @@ msgid "SubSource API key rejected"
 msgstr ""
 
 msgid "SubSource requires an API key"
+msgstr ""
+
+msgid "SubsSupport"
 msgstr ""
 
 msgid "SubsSupport DVB player"
