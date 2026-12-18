@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport _ enigma2-plugin by mx3L\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2018-12-31 16:02+0100\n"
 "Last-Translator: Petas\n"
 "Language-Team: OpenSPA <openspa.info>\n"
@@ -21,7 +21,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -394,7 +410,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "Color de fuente (Negrita)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "Color de fuente (Cursiva)"
 
 msgid "Font color (Regular)"
@@ -450,6 +466,9 @@ msgid "Gestdown: too many requests, try again in a minute"
 msgstr ""
 
 msgid "Greek"
+msgstr ""
+
+msgid "Group of encodings tried when loading a subtitles file."
 msgstr ""
 
 #, python-format
@@ -750,6 +769,9 @@ msgstr "Proveedor"
 msgid "Provider name"
 msgstr "Nombre de proveedor"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -881,6 +903,10 @@ msgstr "Ajustes de búsqueda"
 msgid "Search subtitles"
 msgstr "Buscar subtítulos"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -991,11 +1017,17 @@ msgstr ""
 msgid "SubSource requires an API key"
 msgstr ""
 
+msgid "SubsSupport"
+msgstr ""
+
 msgid "SubsSupport DVB player"
 msgstr "Reproductor SubsSupport DVB"
 
 msgid "SubsSupport downloader"
 msgstr "Descarga SubsSupport"
+
+msgid "SubsSupport providers"
+msgstr ""
 
 msgid "SubsSupport settings"
 msgstr "Ajustes SubsSupport"

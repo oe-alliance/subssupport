@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BH_SubsSupport\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2017-06-16 08:43+0300\n"
 "Last-Translator: Vytenis P. <vyteniui@gmail.com>\n"
 "Language-Team: Vytenis P. <vyteniui@edlonta.lt>\n"
@@ -21,7 +21,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -393,7 +409,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "Šrifto spalva (paryškintas)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "Šrifto spalva (kursyvas)"
 
 msgid "Font color (Regular)"
@@ -449,6 +465,9 @@ msgid "Gestdown: too many requests, try again in a minute"
 msgstr ""
 
 msgid "Greek"
+msgstr ""
+
+msgid "Group of encodings tried when loading a subtitles file."
 msgstr ""
 
 #, python-format
@@ -749,6 +768,9 @@ msgstr "tiekėją"
 msgid "Provider name"
 msgstr "Tiekėjo pavadinimas"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -880,6 +902,10 @@ msgstr "Paieškos nuostatos"
 msgid "Search subtitles"
 msgstr "Subtitrų paieška"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -990,11 +1016,17 @@ msgstr ""
 msgid "SubSource requires an API key"
 msgstr ""
 
+msgid "SubsSupport"
+msgstr ""
+
 msgid "SubsSupport DVB player"
 msgstr "Subtitrai - DVB leistuvas"
 
 msgid "SubsSupport downloader"
 msgstr "Subtitrai - įkėlimas"
+
+msgid "SubsSupport providers"
+msgstr ""
 
 msgid "SubsSupport settings"
 msgstr "Subtitrai - parametrai"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2016-07-12 15:24+0200\n"
 "Last-Translator: satdreamgr\n"
 "Language-Team: sety <tim1065@mail.ru>\n"
@@ -20,7 +20,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -392,7 +408,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "Колір шрифту (жирний)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "Колір шрифту (курсив)"
 
 msgid "Font color (Regular)"
@@ -449,6 +465,9 @@ msgstr ""
 
 msgid "Greek"
 msgstr "Грецька"
+
+msgid "Group of encodings tried when loading a subtitles file."
+msgstr ""
 
 #, python-format
 msgid "Hearing impaired notes: %d"
@@ -748,6 +767,9 @@ msgstr "Поставщик"
 msgid "Provider name"
 msgstr "Ім'я постачальника"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -879,6 +901,10 @@ msgstr "Налаштування пошуку"
 msgid "Search subtitles"
 msgstr "Пошук субтитрів"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -989,11 +1015,17 @@ msgstr ""
 msgid "SubSource requires an API key"
 msgstr ""
 
+msgid "SubsSupport"
+msgstr ""
+
 msgid "SubsSupport DVB player"
 msgstr "Субтитри - DVB плеєр"
 
 msgid "SubsSupport downloader"
 msgstr "Субтитри - завантаження"
+
+msgid "SubsSupport providers"
+msgstr ""
 
 msgid "SubsSupport settings"
 msgstr "Субтитри - налаштування"

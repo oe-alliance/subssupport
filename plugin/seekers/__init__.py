@@ -4,7 +4,7 @@ Created on Feb 10, 2014
 @author: marko
 '''
 try:
-    from . import _
+    from .. import _
 except ImportError:
     def _(txt):
         return txt

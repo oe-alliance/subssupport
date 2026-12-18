@@ -348,7 +348,8 @@ class E2SettingsProvider(dict):
     def __init__(self, providerName, configSubSection, defaults):
         providerName = providerName.replace('.', '_')
         self.__providerName = providerName
-        setattr(configSubSection, providerName, ConfigSubsection())
+        if getattr(configSubSection, providerName, None) is None:  # created once, setup.xml and OpenWebif use the same entries
+            setattr(configSubSection, providerName, ConfigSubsection())
         self.__rootConfigListEntry = getattr(configSubSection, providerName)
         self.__defaults = defaults
         self.createSettings()
@@ -383,7 +384,8 @@ class E2SettingsProvider(dict):
 
     def createSettings(self):
         for name, value in self.__defaults.items():
-            self.createConfigEntry(name, value['type'], value['default'])
+            if self.getConfigEntry(name) is None:
+                self.createConfigEntry(name, value['type'], value['default'])
 
     def createConfigEntry(self, name, type, default, *args, **kwargs):
         if type == 'text':
