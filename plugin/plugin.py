@@ -1,7 +1,9 @@
 from . import _, __version__
 from Components.ActionMap import ActionMap
 from Components.Sources.List import List
+from Components.config import ConfigDirectory
 from Plugins.Plugin import PluginDescriptor
+from Screens.LocationBox import LocationBox
 from Screens.Screen import Screen
 from Screens.Setup import Setup
 
@@ -10,6 +12,23 @@ from .subtitlesdvb import SubsSupportDVB
 
 # setup.xml and OpenWebif need the config entries before any plugin screen is opened
 initSubsSettings()
+
+
+class SubsSupportSetup(Setup):
+    def __init__(self, session):
+        Setup.__init__(self, session, "SubsSupport", plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
+
+    def keySelect(self):
+        item = self.getCurrentItem()
+        if isinstance(item, ConfigDirectory):
+            def pathSelected(path):
+                if path:
+                    item.value = path
+                    self["config"].invalidateCurrent()
+
+            self.session.openWithCallback(pathSelected, LocationBox, text=self.getCurrentEntry(), currDir=item.value)
+        else:
+            Setup.keySelect(self)
 
 
 def openSubtitlesSearch(session, **kwargs):
@@ -77,7 +96,7 @@ class SubsSupportSettings(Screen):
         elif selection == "embedded":
             self.session.open(Setup, "Subtitle")
         else:
-            self.session.open(Setup, "SubsSupport", plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
+            self.session.open(SubsSupportSetup)
 
 
 def Plugins(**kwargs):
