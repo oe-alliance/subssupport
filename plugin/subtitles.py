@@ -2726,17 +2726,6 @@ class SubsSetupEmbedded(BaseMenuScreen):
         self.close(reloadEmbeddedScreen)
 
 
-class SubsSetupGeneral(BaseMenuScreen):
-    def __init__(self, session, generalSettings):
-        BaseMenuScreen.__init__(self, session, _("General settings"))
-        self.generalSettings = generalSettings
-
-    def buildMenu(self):
-        self["config"].setList([
-            getConfigListEntry(_("Pause video on opening subtitles menu"), self.generalSettings.pauseVideoOnSubtitlesMenu),
-            getConfigListEntry(_("Encoding"), self.generalSettings.encodingsGroup),
-        ])
-
 
 def downloadMovieImages(details, title, releaseYear, imagesPath):
     """Downloads poster, logo, backdrop and 4 cast pictures of a movie, returns a DeferredList."""

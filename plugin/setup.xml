@@ -1,0 +1,97 @@
+<setupxml>
+	<setup key="SubsSupportGeneral" title="SubsSupport - General settings" showOpenWebif="1">
+		<item level="0" text="Pause video on opening subtitles menu">config.plugins.subtitlesSupport.pauseVideoOnSubtitlesMenu</item>
+		<item level="0" text="Encoding" description="Group of encodings tried when loading a subtitles file.">config.plugins.subtitlesSupport.encodingsGroup</item>
+		<item level="0" text="Settings TMDB data Path">config.plugins.subtitlesSupport.settingsTMDBDataPath</item>
+		<item level="2" text="Hide delay">config.plugins.subtitlesSupport.engine.expert.hideDelay</item>
+		<item level="2" text="Sync delay">config.plugins.subtitlesSupport.engine.expert.syncDelay</item>
+		<item level="2" text="Player delay">config.plugins.subtitlesSupport.engine.expert.playerDelay</item>
+		<item level="2" text="Refresh delay">config.plugins.subtitlesSupport.engine.expert.refreshDelay</item>
+		<item level="2" text="PTS check delay">config.plugins.subtitlesSupport.engine.expert.ptsDelayCheck</item>
+	</setup>
+	<setup key="SubsSupportExternal" title="SubsSupport - External subtitles settings" showOpenWebif="1">
+		<item level="0" text="Font type (Regular)">config.plugins.subtitlesSupport.external.font.regular.type</item>
+		<item level="0" text="Font color (Regular)">config.plugins.subtitlesSupport.external.font.regular.color</item>
+		<item level="0" text="Font transparency (Regular)">config.plugins.subtitlesSupport.external.font.regular.alpha</item>
+		<item level="0" text="Font type (Italic)">config.plugins.subtitlesSupport.external.font.italic.type</item>
+		<item level="0" text="Font color (Italic)">config.plugins.subtitlesSupport.external.font.italic.color</item>
+		<item level="0" text="Font transparency (Italic)">config.plugins.subtitlesSupport.external.font.italic.alpha</item>
+		<item level="0" text="Font type (Bold)">config.plugins.subtitlesSupport.external.font.bold.type</item>
+		<item level="0" text="Font color (Bold)">config.plugins.subtitlesSupport.external.font.bold.color</item>
+		<item level="0" text="Font transparency (Bold)">config.plugins.subtitlesSupport.external.font.bold.alpha</item>
+		<item level="0" text="Font size">config.plugins.subtitlesSupport.external.font.size</item>
+		<item level="0" text="Position">config.plugins.subtitlesSupport.external.position</item>
+		<item level="0" text="Shadow">config.plugins.subtitlesSupport.external.shadow.enabled</item>
+		<if conditional="config.plugins.subtitlesSupport.external.shadow.enabled.value">
+			<item level="0" text="Shadow type" indent="1">config.plugins.subtitlesSupport.external.shadow.type</item>
+			<if conditional="config.plugins.subtitlesSupport.external.shadow.type.value == 'offset'">
+				<item level="0" text="Shadow X-offset" indent="1">config.plugins.subtitlesSupport.external.shadow.xOffset</item>
+				<item level="0" text="Shadow Y-offset" indent="1">config.plugins.subtitlesSupport.external.shadow.yOffset</item>
+			<else />
+				<item level="0" text="Shadow size" indent="1">config.plugins.subtitlesSupport.external.shadow.size</item>
+			</if>
+			<item level="0" text="Shadow color" indent="1">config.plugins.subtitlesSupport.external.shadow.color</item>
+		</if>
+		<item level="0" text="Background">config.plugins.subtitlesSupport.external.background.enabled</item>
+		<if conditional="config.plugins.subtitlesSupport.external.background.enabled.value">
+			<item level="0" text="Background type" indent="1">config.plugins.subtitlesSupport.external.background.type</item>
+			<item level="0" text="Background X-offset" indent="1" conditional="config.plugins.subtitlesSupport.external.background.type.value == 'dynamic'">config.plugins.subtitlesSupport.external.background.xOffset</item>
+			<item level="0" text="Background Y-offset" indent="1" conditional="config.plugins.subtitlesSupport.external.background.type.value == 'dynamic'">config.plugins.subtitlesSupport.external.background.yOffset</item>
+			<item level="0" text="Background color" indent="1">config.plugins.subtitlesSupport.external.background.color</item>
+			<item level="0" text="Background transparency" indent="1">config.plugins.subtitlesSupport.external.background.alpha</item>
+			<item level="0" text="Background height" indent="1" conditional="config.plugins.subtitlesSupport.external.background.type.value != 'dynamic'">config.plugins.subtitlesSupport.external.background.height</item>
+		</if>
+		<item level="0" text="Subtitle translation mode">config.plugins.subtitlesSupport.external.translate.mode</item>
+		<if conditional="config.plugins.subtitlesSupport.external.translate.mode.value != 'off'">
+			<item level="0" text="Translate from" indent="1">config.plugins.subtitlesSupport.external.translate.source</item>
+			<item level="0" text="Translate to" indent="1">config.plugins.subtitlesSupport.external.translate.target</item>
+		</if>
+	</setup>
+	<setup key="SubsSupportSearch" title="SubsSupport - Search settings" showOpenWebif="1">
+		<item level="0" text="Manual search">config.plugins.subtitlesSupport.search.manualSearch</item>
+		<item level="0" text="Enable title suggestions">config.plugins.subtitlesSupport.search.suggestions.enabled</item>
+		<if conditional="config.plugins.subtitlesSupport.search.suggestions.enabled.value">
+			<item level="0" text="Suggestions provider" indent="1">config.plugins.subtitlesSupport.search.suggestions.provider</item>
+			<item level="0" text="OpenSubtitles API key for suggestions" indent="1" conditional="config.plugins.subtitlesSupport.search.suggestions.provider.value == 'opensubtitles'">config.plugins.subtitlesSupport.search.suggestions.apiKey</item>
+		</if>
+		<item level="0" text="Subtitles provider timeout">config.plugins.subtitlesSupport.search.timeout</item>
+		<item level="0" text="Check search parameters before subtitles search">config.plugins.subtitlesSupport.search.openParamsDialogOnSearch</item>
+		<item level="0" text="Sort subtitles list by">config.plugins.subtitlesSupport.search.defaultSort</item>
+		<item level="0" text="Save subtitles as">config.plugins.subtitlesSupport.search.saveAs</item>
+		<item level="0" text="Save subtitles as (fallback)">config.plugins.subtitlesSupport.search.saveAsFallback</item>
+		<item level="0" text="Add subtitle's language to filename">config.plugins.subtitlesSupport.search.addLangToSubsFilename</item>
+		<item level="0" text="Save subtitles to">config.plugins.subtitlesSupport.search.saveTo</item>
+		<item level="0" text="Subtitles download path">config.plugins.subtitlesSupport.search.downloadPath</item>
+		<item level="0" text="Subtitles temp path">config.plugins.subtitlesSupport.search.tmpPath</item>
+		<item level="0" text="Always ask before overwriting existing subtitles">config.plugins.subtitlesSupport.search.askOverwriteExistingSubs</item>
+		<item level="0" text="Load subtitles after download">config.plugins.subtitlesSupport.search.loadSubtitlesAfterDownload</item>
+		<item level="0" text="Download best subtitles on playback start">config.plugins.subtitlesSupport.search.autoDownload</item>
+		<item level="0" text="Minimum match for automatic download" indent="1" conditional="config.plugins.subtitlesSupport.search.autoDownload.value != 'off'">config.plugins.subtitlesSupport.search.autoDownloadMinRank</item>
+		<item level="0" text="Save downloaded subtitles to history">config.plugins.subtitlesSupport.search.downloadHistory.enabled</item>
+		<if conditional="config.plugins.subtitlesSupport.search.downloadHistory.enabled.value">
+			<item level="0" text="Load/Save download history directory" indent="1">config.plugins.subtitlesSupport.search.downloadHistory.path</item>
+			<item level="0" text="Max history entries" indent="1">config.plugins.subtitlesSupport.search.downloadHistory.limit</item>
+			<item level="0" text="Remove action" indent="1">config.plugins.subtitlesSupport.search.downloadHistory.removeAction</item>
+			<item level="0" text="Ask on remove action" indent="1">config.plugins.subtitlesSupport.search.downloadHistory.removeActionAsk</item>
+		</if>
+	</setup>
+	<setup key="SubsSupportCleanup" title="SubsSupport - Clean up subtitles" showOpenWebif="1">
+		<item level="0" text="Remove hearing impaired notes" description="Removes [descriptions] and (sounds) and lines with only music notes.">config.plugins.subtitlesSupport.cleanup.hearingImpaired</item>
+		<item level="0" text="Remove speaker names" description="Removes names in capitals at the start of a line, e.g. 'JOHN:'.">config.plugins.subtitlesSupport.cleanup.speakers</item>
+		<item level="0" text="Remove formatting tags" description="Removes italic, bold, color and position tags.">config.plugins.subtitlesSupport.cleanup.tags</item>
+		<item level="0" text="Remove advertising lines" description="Removes web addresses and credit lines of subtitle sites and translators.">config.plugins.subtitlesSupport.cleanup.ads</item>
+		<item level="0" text="Fix overlapping times" description="Ends a subtitle when the next one starts, subtitles starting at the same time are merged.">config.plugins.subtitlesSupport.cleanup.overlaps</item>
+	</setup>
+	<setup key="SubsSupportDVB" title="SubsSupport - DVB player settings" showOpenWebif="1">
+		<item level="0" text="Auto sync to current event">config.plugins.subsSupport.dvb.autoSync</item>
+		<item level="0" text="Use the saved delay of the event or channel" description="Key 6 in the DVB player saves the delay, key 5 applies it again.">config.plugins.subsSupport.dvb.savedDelay</item>
+		<item level="0" text="Try to correct FPS drift with FPS ratio" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio">config.plugins.subsSupport.dvb.fpsDriftEnable</item>
+		<if conditional="config.plugins.subsSupport.dvb.fpsDriftEnable.value">
+			<item level="0" text="Override ratio for %s fps (standard is 1.0000)" data="23.976" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio" indent="1">config.plugins.subsSupport.dvb.fpsRatio_23_976</item>
+			<item level="0" text="Override ratio for %s fps (standard is 1.0000)" data="24.000" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio" indent="1">config.plugins.subsSupport.dvb.fpsRatio_24_000</item>
+			<item level="0" text="Override ratio for %s fps (standard is 1.0000)" data="25.000" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio" indent="1">config.plugins.subsSupport.dvb.fpsRatio_25_000</item>
+			<item level="0" text="Override ratio for %s fps (standard is 1.0000)" data="29.970" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio" indent="1">config.plugins.subsSupport.dvb.fpsRatio_29_970</item>
+			<item level="0" text="Override ratio for %s fps (standard is 1.0000)" data="30.000" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio" indent="1">config.plugins.subsSupport.dvb.fpsRatio_30_000</item>
+		</if>
+	</setup>
+</setupxml>

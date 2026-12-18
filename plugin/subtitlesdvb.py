@@ -12,7 +12,7 @@ from Components.Label import Label
 from Components.MenuList import MenuList
 from Components.MultiContent import MultiContentEntryText
 from Components.Sources.StaticText import StaticText
-from Components.config import config, configfile, getConfigListEntry, ConfigOnOff, ConfigSubsection, ConfigText
+from Components.config import config, configfile, ConfigOnOff, ConfigSubsection, ConfigText
 from Screens.HelpMenu import HelpableScreen
 from Screens.MessageBox import MessageBox
 from Screens.MinuteInput import MinuteInput
@@ -22,7 +22,7 @@ from skin import parseColor
 
 from . import _
 from .compat import eConnectCallback
-from .e2_utils import getFps, fps_float, BaseMenuScreen, getDesktopSize, scaled
+from .e2_utils import getFps, fps_float, getDesktopSize, scaled
 from .parsers.baseparser import ParseError
 from .process import LoadError, DecodeError, ParserNotFoundError
 from .utils import ChannelDelayStore
@@ -50,35 +50,6 @@ FPS_RATIO_SETTINGS = (
     ("29.970", config.plugins.subsSupport.dvb.fpsRatio_29_970),
     ("30.000", config.plugins.subsSupport.dvb.fpsRatio_30_000),
 )
-
-
-class SubsSetupDVBPlayer(BaseMenuScreen):
-    def __init__(self, session, dvbSettings):
-        BaseMenuScreen.__init__(self, session, _("DVB player settings"), on_change=self._onEntryChanged)
-        self.dvbSettings = dvbSettings
-
-    def buildMenu(self):
-        lst = []
-        lst.append(getConfigListEntry(_("Auto sync to current event"), self.dvbSettings.autoSync))
-        lst.append(getConfigListEntry(_("Use the saved delay of the event or channel"), self.dvbSettings.savedDelay,
-                                      _("Key 6 in the DVB player saves the delay, key 5 applies it again.")))
-        # no spacer or hint rows: OK on a ConfigNothing row opens an empty choice list, the hint is the description
-        hint = _("Subtitles late: decrease ratio. Subtitles rush: increase ratio")
-        lst.append(getConfigListEntry(_("Try to correct FPS drift with FPS ratio"), config.plugins.subsSupport.dvb.fpsDriftEnable, hint))
-        if config.plugins.subsSupport.dvb.fpsDriftEnable.value:
-            for fps, cfg in FPS_RATIO_SETTINGS:
-                lst.append(getConfigListEntry(_("Override ratio for %s fps (standard is 1.0000)") % fps, cfg, hint))
-        self["config"].setList(lst)
-
-    def _onEntryChanged(self):
-        cur = self["config"].getCurrent()
-        if cur and cur[1] is config.plugins.subsSupport.dvb.fpsDriftEnable:
-            self.buildMenu()
-
-    def configElements(self):
-        # the ratio rows are hidden while the drift correction is off
-        elements = BaseMenuScreen.configElements(self)
-        return elements + [cfg for fps, cfg in FPS_RATIO_SETTINGS if cfg not in elements]
 
 
 class SubsSupportDVB(object):

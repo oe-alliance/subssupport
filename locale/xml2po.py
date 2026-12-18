@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+# Prints the translatable attributes (title, text, description) of the given xml files as pot entries
+from sys import argv
+from xml.etree.ElementTree import parse
+
+strings = set()
+for fileName in argv[1:]:
+    for element in parse(fileName).iter():
+        strings.update(x for x in (element.get("title"), element.get("text"), element.get("description")) if x and x.strip())
+for text in sorted(strings):
+    text = text.replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", "\\n")
+    print("\nmsgid \"%s\"\nmsgstr \"\"" % text)

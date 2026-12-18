@@ -2,13 +2,14 @@ from . import _, __version__
 from Components.ActionMap import ActionMap
 from Components.Sources.List import List
 from Plugins.Plugin import PluginDescriptor
-from Components.config import config
 from Screens.Screen import Screen
 from Screens.Setup import Setup
 
-from .subtitles import E2SubsSeeker, SubsSearch, initSubsSettings, \
-    SubsSetupGeneral, SubsSearchSettings, SubsSetupExternal
-from .subtitlesdvb import SubsSupportDVB, SubsSetupDVBPlayer
+from .subtitles import E2SubsSeeker, SubsSearch, initSubsSettings, SubsSearchSettings
+from .subtitlesdvb import SubsSupportDVB
+
+# setup.xml and OpenWebif need the config entries before any plugin screen is opened
+initSubsSettings()
 
 
 def openSubtitlesSearch(session, **kwargs):
@@ -28,8 +29,7 @@ def openSubtitlesPlayer(session, **kwargs):
 
 
 def openSubsSupportSettings(session, **kwargs):
-    settings = initSubsSettings()
-    session.open(SubsSupportSettings, settings, settings.search, settings.external, settings.embedded, config.plugins.subsSupport.dvb)
+    session.open(SubsSupportSettings, initSubsSettings().search)
 
 
 class SubsSupportSettings(Screen):
@@ -50,13 +50,9 @@ class SubsSupportSettings(Screen):
         </screen>
         """
 
-    def __init__(self, session, generalSettings, searchSettings, externalSettings, embeddedSettings, dvbSettings):
+    def __init__(self, session, searchSettings):
         Screen.__init__(self, session)
-        self.generalSettings = generalSettings
         self.searchSettings = searchSettings
-        self.externalSettings = externalSettings
-        self.embeddedSettings = embeddedSettings
-        self.dvbSettings = dvbSettings
         self["menuList"] = List()
         self["actionmap"] = ActionMap(["OkCancelActions", "DirectionActions"],
         {
@@ -74,36 +70,18 @@ class SubsSupportSettings(Screen):
             (_("External subtitles settings"), "external"),
             (_("Embedded subtitles settings"), "embedded"),
             (_("Search settings"), "search"),
+            (_("Clean up subtitles"), "cleanup"),
             (_("DVB player settings"), "dvb")])
 
     def confirmSelection(self):
         selection = self["menuList"].getCurrent()[1]
-        if selection == "general":
-            self.openGeneralSettings()
-        elif selection == "external":
-            self.openExternalSettings()
+        if selection == "search":
+            self.session.open(SubsSearchSettings, self.searchSettings, E2SubsSeeker(self.session, self.searchSettings, True), True)
         elif selection == "embedded":
-            self.openEmbeddedSettings()
-        elif selection == "search":
-            self.openSearchSettings()
-        elif selection == "dvb":
-            self.openDVBPlayerSettings()
-
-    def openGeneralSettings(self):
-        self.session.open(SubsSetupGeneral, self.generalSettings)
-
-    def openSearchSettings(self):
-        seeker = E2SubsSeeker(self.session, self.searchSettings, True)
-        self.session.open(SubsSearchSettings, self.searchSettings, seeker, True)
-
-    def openExternalSettings(self):
-        self.session.open(SubsSetupExternal, self.externalSettings)
-
-    def openEmbeddedSettings(self):
-        self.session.open(Setup, "Subtitle")
-
-    def openDVBPlayerSettings(self):
-        self.session.open(SubsSetupDVBPlayer, self.dvbSettings)
+            self.session.open(Setup, "Subtitle")
+        else:
+            setupKey = {"general": "SubsSupportGeneral", "external": "SubsSupportExternal", "cleanup": "SubsSupportCleanup", "dvb": "SubsSupportDVB"}[selection]
+            self.session.open(Setup, setupKey, plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
 
 
 def Plugins(**kwargs):
