@@ -15,8 +15,8 @@ initSubsSettings()
 
 
 class SubsSupportSetup(Setup):
-    def __init__(self, session):
-        Setup.__init__(self, session, "SubsSupport", plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
+    def __init__(self, session, setup="SubsSupport"):
+        Setup.__init__(self, session, setup, plugin="Extensions/SubsSupport", PluginLanguageDomain="SubsSupport")
 
     def keySelect(self):
         item = self.getCurrentItem()
@@ -86,6 +86,7 @@ class SubsSupportSettings(Screen):
     def layoutFinished(self):
         self["menuList"].setList([
             (_("Settings"), "settings"),
+            (_("Providers"), "providers"),
             (_("Embedded subtitles settings"), "embedded"),
             (_("Search settings"), "search")])
 
@@ -95,6 +96,8 @@ class SubsSupportSettings(Screen):
             self.session.open(SubsSearchSettings, self.searchSettings, E2SubsSeeker(self.session, self.searchSettings, True), True)
         elif selection == "embedded":
             self.session.open(Setup, "Subtitle")
+        elif selection == "providers":
+            self.session.open(SubsSupportSetup, "SubsSupportProviders")
         else:
             self.session.open(SubsSupportSetup)
 

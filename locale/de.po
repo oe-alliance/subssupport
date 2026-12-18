@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport _ enigma2-plugin by mx3L\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 10:25+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2026-10-02 20:30+0200\n"
 "Last-Translator: Mr.Servo <mrservo via GitHub.com>\n"
 "Language-Team: OpenSPA <openspa.info>\n"
@@ -23,8 +23,24 @@ msgstr ""
 "als %s"
 
 #, python-format
+msgid "%s API key"
+msgstr "%s API-Schlüssel"
+
+#, python-format
+msgid "%s password"
+msgstr "%s Passwort"
+
+#, python-format
 msgid "%s requires: %s"
 msgstr "%s benötigt: %s"
+
+#, python-format
+msgid "%s search path"
+msgstr "%s Suchpfad"
+
+#, python-format
+msgid "%s username"
+msgstr "%s Benutzername"
 
 msgid "5: Apply the saved delay"
 msgstr "5: Gespeicherte Verzögerung anwenden"
@@ -754,6 +770,9 @@ msgstr "Anbieter"
 msgid "Provider name"
 msgstr "Name des Anbieters"
 
+msgid "Providers"
+msgstr "Anbieter"
+
 msgid "RED: Open subtitle picker"
 msgstr "ROT: Untertitelauswahl öffnen"
 
@@ -885,6 +904,10 @@ msgstr "Sucheinstellungen"
 msgid "Search subtitles"
 msgstr "Untertitel suchen"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr "Untertitel mit %s suchen."
+
 msgid "Searching TMDB..."
 msgstr "TMDB wird durchsucht..."
 
@@ -1005,6 +1028,9 @@ msgstr "SubsSupport DVB-Player"
 
 msgid "SubsSupport downloader"
 msgstr "SubsSupport-Downloader"
+
+msgid "SubsSupport providers"
+msgstr "SubsSupport Anbieter"
 
 msgid "SubsSupport settings"
 msgstr "SubsSupport-Einstellungen"

@@ -179,7 +179,7 @@ class LocalDriveSeeker(XBMCSubtitlesAdapter):
     id = 'localdrive'
     provider_name = 'LocalDrive'
     supported_langs = allLang()
-    default_settings = {'LocalSearchPath': {'label': _("Search Path"), 'type': 'text', 'default': "/media/hdd/subs", 'pos': 0}}
+    default_settings = {'LocalSearchPath': {'label': _("Search Path"), 'type': 'directory', 'default': "/media/hdd/subs", 'pos': 0}}
 
 
 try:
@@ -227,7 +227,7 @@ class SubsourceSeeker(XBMCSubtitlesAdapter):
         error, module = module, None
     provider_name = 'Subsource'
     supported_langs = allLang()
-    default_settings = {'SubSource_API_KEY': {'label': _("API key"), 'type': 'text', 'default': '', 'pos': 0}}
+    default_settings = {'SubSource_API_KEY': {'label': _("API key"), 'type': 'password', 'default': '', 'pos': 0}}
     required_settings = ('SubSource_API_KEY',)
 
 
@@ -247,7 +247,7 @@ class OpenSubtitles2Seeker(XBMCSubtitlesAdapter):
     default_settings = {
         'OpenSubtitles_username': {'label': _("Username"), 'type': 'text', 'default': "", 'pos': 0},
         'OpenSubtitles_password': {'label': _("Password"), 'type': 'password', 'default': "", 'pos': 1},
-        'OpenSubtitles_API_KEY': {'label': _("API key"), 'type': 'text', 'default': '', 'pos': 2}
+        'OpenSubtitles_API_KEY': {'label': _("API key"), 'type': 'password', 'default': '', 'pos': 2}
     }
     required_settings = ('OpenSubtitles_API_KEY',)
 
@@ -265,7 +265,7 @@ class SubdlSeeker(XBMCSubtitlesAdapter):
     id = 'subdl.com'
     provider_name = 'Subdl'
     supported_langs = allLang()
-    default_settings = {'Subdl_API_KEY': {'label': _("API key"), 'type': 'text', 'default': '', 'pos': 0}}
+    default_settings = {'Subdl_API_KEY': {'label': _("API key"), 'type': 'password', 'default': '', 'pos': 0}}
     required_settings = ('Subdl_API_KEY',)
 
 
@@ -282,7 +282,7 @@ class WyzieSeeker(XBMCSubtitlesAdapter):
     id = 'wyzie'
     provider_name = 'Wyzie Subs'
     supported_langs = allLang()
-    default_settings = {'Wyzie_API_KEY': {'label': _("API key"), 'type': 'text', 'default': '', 'pos': 0}}
+    default_settings = {'Wyzie_API_KEY': {'label': _("API key"), 'type': 'password', 'default': '', 'pos': 0}}
     required_settings = ('Wyzie_API_KEY',)
 
 
@@ -392,7 +392,7 @@ class PrijevodiOnlineSeeker(XBMCSubtitlesAdapter):
     provider_name = 'Prijevodi-Online'
     supported_langs = ['bs', 'hr', 'sr', 'mk', 'en']
     # searching works without, downloads need the key
-    default_settings = {'PrijevodiOnline_API_KEY': {'label': _("API key"), 'type': 'text', 'default': '', 'pos': 0}}
+    default_settings = {'PrijevodiOnline_API_KEY': {'label': _("API key"), 'type': 'password', 'default': '', 'pos': 0}}
     movie_search = True
     tvshow_search = True
 

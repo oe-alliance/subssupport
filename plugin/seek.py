@@ -212,7 +212,6 @@ class SubsSeeker(object):
                 settings = None
                 settings_provider = settings_provider_cls(provider_id, default_settings, settings_provider_args)
                 if hasattr(seeker, 'error') and seeker.error is not None:
-                    settings_provider.setSetting('enabled', False)
                     self.seekers.append(ErrorSeeker(seeker, tmp_path, download_path, settings, settings_provider, captcha_cb, delay_cb, message_cb))
                 else:
                     self.seekers.append(seeker(tmp_path, download_path, settings, settings_provider, captcha_cb, delay_cb, message_cb))
@@ -441,7 +440,7 @@ class SubsSeeker(object):
 
         providers = set()
         for provider in self.seekers:
-            if provider.settings_provider.getSetting('enabled'):
+            if provider.error is None and provider.settings_provider.getSetting('enabled'):
                 if langs:
                     if check_langs(provider):
                         if movie and provider.movie_search:

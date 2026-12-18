@@ -91,4 +91,39 @@
 			<item level="0" text="Override ratio for %s fps (standard is 1.0000)" data="30.000" description="Subtitles late: decrease ratio. Subtitles rush: increase ratio" indent="1">config.plugins.subsSupport.dvb.fpsRatio_30_000</item>
 		</if>
 	</setup>
+	<setup key="SubsSupportProviders" title="SubsSupport providers" showOpenWebif="1">
+		<item level="0" text="%s" description="Search subtitles with %s." data="LocalDrive">config.plugins.subtitlesSupport.search.localdrive.enabled</item>
+		<item level="0" text="%s search path" data="LocalDrive" indent="1" conditional="config.plugins.subtitlesSupport.search.localdrive.enabled.value">config.plugins.subtitlesSupport.search.localdrive.LocalSearchPath</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Subsource">config.plugins.subtitlesSupport.search.subsource.enabled</item>
+		<item level="0" text="%s API key" data="Subsource" indent="1" conditional="config.plugins.subtitlesSupport.search.subsource.enabled.value">config.plugins.subtitlesSupport.search.subsource.SubSource_API_KEY</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Subdl">config.plugins.subtitlesSupport.search.subdl_com.enabled</item>
+		<item level="0" text="%s API key" data="Subdl" indent="1" conditional="config.plugins.subtitlesSupport.search.subdl_com.enabled.value">config.plugins.subtitlesSupport.search.subdl_com.Subdl_API_KEY</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="OpenSubtitles.com">config.plugins.subtitlesSupport.search.opensubtitles_com.enabled</item>
+		<item level="0" text="%s username" data="OpenSubtitles.com" indent="1" conditional="config.plugins.subtitlesSupport.search.opensubtitles_com.enabled.value">config.plugins.subtitlesSupport.search.opensubtitles_com.OpenSubtitles_username</item>
+		<item level="0" text="%s password" data="OpenSubtitles.com" indent="1" conditional="config.plugins.subtitlesSupport.search.opensubtitles_com.enabled.value">config.plugins.subtitlesSupport.search.opensubtitles_com.OpenSubtitles_password</item>
+		<item level="0" text="%s API key" data="OpenSubtitles.com" indent="1" conditional="config.plugins.subtitlesSupport.search.opensubtitles_com.enabled.value">config.plugins.subtitlesSupport.search.opensubtitles_com.OpenSubtitles_API_KEY</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Wyzie Subs">config.plugins.subtitlesSupport.search.wyzie.enabled</item>
+		<item level="0" text="%s API key" data="Wyzie Subs" indent="1" conditional="config.plugins.subtitlesSupport.search.wyzie.enabled.value">config.plugins.subtitlesSupport.search.wyzie.Wyzie_API_KEY</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="OpenSubtitles.org">config.plugins.subtitlesSupport.search.opensubtitles_org.enabled</item>
+		<item level="0" text="%s username" data="OpenSubtitles.org" indent="1" conditional="config.plugins.subtitlesSupport.search.opensubtitles_org.enabled.value">config.plugins.subtitlesSupport.search.opensubtitles_org.OpenSubtitlesOrg_username</item>
+		<item level="0" text="%s password" data="OpenSubtitles.org" indent="1" conditional="config.plugins.subtitlesSupport.search.opensubtitles_org.enabled.value">config.plugins.subtitlesSupport.search.opensubtitles_org.OpenSubtitlesOrg_password</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="OpenSubtitles (Stremio)">config.plugins.subtitlesSupport.search.opensubtitles_stremio.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Gestdown (Addic7ed)">config.plugins.subtitlesSupport.search.gestdown.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Subtitlesmora">config.plugins.subtitlesSupport.search.archive_org.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Ytssubs">config.plugins.subtitlesSupport.search.ytssubs.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="JustSubtitles">config.plugins.subtitlesSupport.search.justsubtitles.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Indexsubtitle.cc">config.plugins.subtitlesSupport.search.indexsubtitle.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Moviesubtitles.org">config.plugins.subtitlesSupport.search.moviesubtitles.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Subtitlecat">config.plugins.subtitlesSupport.search.subtitlecat.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Sub_Scene_com">config.plugins.subtitlesSupport.search.sub_scene_com.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Subf2m">config.plugins.subtitlesSupport.search.subf2m.enabled</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Titulky.com">config.plugins.subtitlesSupport.search.titulky_com.enabled</item>
+		<item level="0" text="%s username" data="Titulky.com" indent="1" conditional="config.plugins.subtitlesSupport.search.titulky_com.enabled.value">config.plugins.subtitlesSupport.search.titulky_com.Titulkyuser</item>
+		<item level="0" text="%s password" data="Titulky.com" indent="1" conditional="config.plugins.subtitlesSupport.search.titulky_com.enabled.value">config.plugins.subtitlesSupport.search.titulky_com.Titulkypass</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Titlovi">config.plugins.subtitlesSupport.search.titlovi.enabled</item>
+		<item level="0" text="%s username" data="Titlovi" indent="1" conditional="config.plugins.subtitlesSupport.search.titlovi.enabled.value">config.plugins.subtitlesSupport.search.titlovi.username</item>
+		<item level="0" text="%s password" data="Titlovi" indent="1" conditional="config.plugins.subtitlesSupport.search.titlovi.enabled.value">config.plugins.subtitlesSupport.search.titlovi.password</item>
+		<item level="0" text="%s" description="Search subtitles with %s." data="Prijevodi-Online">config.plugins.subtitlesSupport.search.prijevodionline.enabled</item>
+		<item level="0" text="%s API key" data="Prijevodi-Online" indent="1" conditional="config.plugins.subtitlesSupport.search.prijevodionline.enabled.value">config.plugins.subtitlesSupport.search.prijevodionline.PrijevodiOnline_API_KEY</item>
+	</setup>
 </setupxml>

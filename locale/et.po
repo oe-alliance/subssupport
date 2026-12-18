@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 10:25+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: rimas\n"
 "Language-Team: \n"
@@ -20,7 +20,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -751,6 +767,9 @@ msgstr "Levitaja"
 msgid "Provider name"
 msgstr "Levitaja nimi"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -882,6 +901,10 @@ msgstr "Otsingu seadistus"
 msgid "Search subtitles"
 msgstr "Otsi subtiitreid"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -1000,6 +1023,9 @@ msgstr "SubsSupport subtiitrid"
 
 msgid "SubsSupport downloader"
 msgstr "Subtiitrite hankimine"
+
+msgid "SubsSupport providers"
+msgstr ""
 
 msgid "SubsSupport settings"
 msgstr "SubsSupport seaded"

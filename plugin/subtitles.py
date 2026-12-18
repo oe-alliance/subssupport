@@ -69,7 +69,7 @@ from .parsers import SubRipParser, MicroDVDParser, AssParser, SubViewerParser, W
 from .process import SubsLoader, DecodeError, ParseError, ParserNotFoundError, \
     LoadError
 from .searchsubs import Messages
-from .seek import SubsSeeker, SubtitlesDownloadError, SubtitlesErrors, rankRelease
+from .seek import SUBTITLES_SEEKERS, SubsSeeker, SubtitlesDownloadError, SubtitlesErrors, rankRelease
 from .seekers.utilities import N_, detectSearchParams, languageTranslate
 from skin import parseColor, parsePosition, parseFont
 from .utils import SimpleLogger, SubsSyncStore, load, toUnicode
@@ -554,6 +554,12 @@ def initSearchSettings(configsubsection):
     configsubsection.useFilePath = ConfigYesNo(default=True)
 
 
+def initProviderSettings(configsubsection):
+    for seeker in SUBTITLES_SEEKERS:
+        seeker.default_settings['enabled'] = {'type': 'yesno', 'default': True, 'label': _('Enabled'), 'pos': -1}
+        E2SettingsProvider(seeker.id, configsubsection, seeker.default_settings)
+
+
 def initSubsSettings(configSubsection=None):
     global GLOBAL_CONFIG_INIT
     if configSubsection:
@@ -582,6 +588,7 @@ def initSubsSettings(configSubsection=None):
     initEngineSettings(subtitles_settings.engine)
     subtitles_settings.search = ConfigSubsection()
     initSearchSettings(subtitles_settings.search)
+    initProviderSettings(subtitles_settings.search)
     subtitles_settings.cleanup = ConfigSubsection()
     initCleanupSettings(subtitles_settings.cleanup)
     return subtitles_settings

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport _ enigma2-plugin by mx3L\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 10:25+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2018-04-20 17:46+0200\n"
 "Last-Translator: peter <sct2003@abv.bg>\n"
 "Language-Team: Bulgarian <>\n"
@@ -22,7 +22,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -753,6 +769,9 @@ msgstr "Сайт"
 msgid "Provider name"
 msgstr "Име на сайта"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -884,6 +903,10 @@ msgstr "Настройки при търсене"
 msgid "Search subtitles"
 msgstr "Търсене на субтитри"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -1001,6 +1024,9 @@ msgid "SubsSupport DVB player"
 msgstr ""
 
 msgid "SubsSupport downloader"
+msgstr ""
+
+msgid "SubsSupport providers"
 msgstr ""
 
 msgid "SubsSupport settings"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 10:25+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2015-02-19 11:05+0100\n"
 "Last-Translator: mx3L <mxfitsat@gmail.com>\n"
 "Language-Team: mx3L <mxfitsat@gmail.com>\n"
@@ -23,7 +23,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -755,6 +771,9 @@ msgstr "Poskytovateľ"
 msgid "Provider name"
 msgstr "Názov poskytovatela"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -887,6 +906,10 @@ msgstr ""
 msgid "Search subtitles"
 msgstr "Vyhľadať titulky"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -1004,6 +1027,9 @@ msgid "SubsSupport DVB player"
 msgstr ""
 
 msgid "SubsSupport downloader"
+msgstr ""
+
+msgid "SubsSupport providers"
 msgstr ""
 
 msgid "SubsSupport settings"
