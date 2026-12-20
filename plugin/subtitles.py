@@ -1468,6 +1468,7 @@ class SubsSupport(SubsSupportEmbedded):
 
 ############ Methods triggered by videoEvents when SubsSupport is subclass of Screen ################
 
+
     def __serviceStarted(self):
         print('[SubsSupport] Service Started')
 
@@ -2731,7 +2732,6 @@ class SubsSetupEmbedded(BaseMenuScreen):
             x[1].save()
         configfile.save()
         self.close(reloadEmbeddedScreen)
-
 
 
 def downloadMovieImages(details, title, releaseYear, imagesPath):
