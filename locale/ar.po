@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Enigma2 Arab translation for SubsSupport Plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2018-11-09 18:31+0000\n"
 "Last-Translator: mosad <abo-mishal@hotmail.com>\n"
 "Language-Team: mosad\n"
@@ -20,7 +20,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -392,7 +408,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr "لون الخط (العريض)"
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr "لون الخط (المائل)"
 
 msgid "Font color (Regular)"
@@ -449,6 +465,9 @@ msgstr ""
 
 msgid "Greek"
 msgstr "اليونان"
+
+msgid "Group of encodings tried when loading a subtitles file."
+msgstr ""
 
 #, python-format
 msgid "Hearing impaired notes: %d"
@@ -748,6 +767,9 @@ msgstr "المزود"
 msgid "Provider name"
 msgstr "اسم المزود"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -879,6 +901,10 @@ msgstr "اعدادات البحث"
 msgid "Search subtitles"
 msgstr "البحث في ملفات الترجمة"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -989,11 +1015,17 @@ msgstr ""
 msgid "SubSource requires an API key"
 msgstr ""
 
+msgid "SubsSupport"
+msgstr ""
+
 msgid "SubsSupport DVB player"
 msgstr "مشغل بلج إنز الترجمة النصية على القنوات"
 
 msgid "SubsSupport downloader"
 msgstr "تحميلات بلج إنز الترجمة"
+
+msgid "SubsSupport providers"
+msgstr ""
 
 msgid "SubsSupport settings"
 msgstr "إعدادات بلج إنز الترجمة"

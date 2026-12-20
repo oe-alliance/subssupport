@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SubsSupport\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 07:58+0100\n"
+"POT-Creation-Date: 2026-12-18 10:56+0100\n"
 "PO-Revision-Date: 2014-02-25 13:35+0100\n"
 "Last-Translator: mickey <mickeyreg@gmail.com>\n"
 "Language-Team: none <hosunio@tlen.pl>\n"
@@ -23,7 +23,23 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%s API key"
+msgstr ""
+
+#, python-format
+msgid "%s password"
+msgstr ""
+
+#, python-format
 msgid "%s requires: %s"
+msgstr ""
+
+#, python-format
+msgid "%s search path"
+msgstr ""
+
+#, python-format
+msgid "%s username"
 msgstr ""
 
 msgid "5: Apply the saved delay"
@@ -396,7 +412,7 @@ msgstr ""
 msgid "Font color (Bold)"
 msgstr ""
 
-msgid "Font color (Italic"
+msgid "Font color (Italic)"
 msgstr ""
 
 msgid "Font color (Regular)"
@@ -452,6 +468,9 @@ msgid "Gestdown: too many requests, try again in a minute"
 msgstr ""
 
 msgid "Greek"
+msgstr ""
+
+msgid "Group of encodings tried when loading a subtitles file."
 msgstr ""
 
 #, python-format
@@ -752,6 +771,9 @@ msgstr "Dostawca"
 msgid "Provider name"
 msgstr "Nazwa dostawcy"
 
+msgid "Providers"
+msgstr ""
+
 msgid "RED: Open subtitle picker"
 msgstr ""
 
@@ -883,6 +905,10 @@ msgstr ""
 msgid "Search subtitles"
 msgstr "Szukaj napisów"
 
+#, python-format
+msgid "Search subtitles with %s."
+msgstr ""
+
 msgid "Searching TMDB..."
 msgstr ""
 
@@ -993,10 +1019,16 @@ msgstr ""
 msgid "SubSource requires an API key"
 msgstr ""
 
+msgid "SubsSupport"
+msgstr ""
+
 msgid "SubsSupport DVB player"
 msgstr ""
 
 msgid "SubsSupport downloader"
+msgstr ""
+
+msgid "SubsSupport providers"
 msgstr ""
 
 msgid "SubsSupport settings"

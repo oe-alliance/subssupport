@@ -69,7 +69,7 @@ from .parsers import SubRipParser, MicroDVDParser, AssParser, SubViewerParser, W
 from .process import SubsLoader, DecodeError, ParseError, ParserNotFoundError, \
     LoadError
 from .searchsubs import Messages
-from .seek import SubsSeeker, SubtitlesDownloadError, SubtitlesErrors, rankRelease
+from .seek import SUBTITLES_SEEKERS, SubsSeeker, SubtitlesDownloadError, SubtitlesErrors, rankRelease
 from .seekers.utilities import N_, detectSearchParams, languageTranslate
 from skin import parseColor, parsePosition, parseFont
 from .utils import SimpleLogger, SubsSyncStore, load, toUnicode
@@ -554,6 +554,12 @@ def initSearchSettings(configsubsection):
     configsubsection.useFilePath = ConfigYesNo(default=True)
 
 
+def initProviderSettings(configsubsection):
+    for seeker in SUBTITLES_SEEKERS:
+        seeker.default_settings['enabled'] = {'type': 'yesno', 'default': True, 'label': _('Enabled'), 'pos': -1}
+        E2SettingsProvider(seeker.id, configsubsection, seeker.default_settings)
+
+
 def initSubsSettings(configSubsection=None):
     global GLOBAL_CONFIG_INIT
     if configSubsection:
@@ -582,6 +588,7 @@ def initSubsSettings(configSubsection=None):
     initEngineSettings(subtitles_settings.engine)
     subtitles_settings.search = ConfigSubsection()
     initSearchSettings(subtitles_settings.search)
+    initProviderSettings(subtitles_settings.search)
     subtitles_settings.cleanup = ConfigSubsection()
     initCleanupSettings(subtitles_settings.cleanup)
     return subtitles_settings
@@ -2591,7 +2598,7 @@ class SubsSetupExternal(BaseMenuScreen):
         configList.append(getConfigListEntry(_("Font color (Regular)"), externalSettings.font.regular.color))
         configList.append(getConfigListEntry(_("Font transparency (Regular)"), externalSettings.font.regular.alpha))
         configList.append(getConfigListEntry(_("Font type (Italic)"), externalSettings.font.italic.type))
-        configList.append(getConfigListEntry(_("Font color (Italic"), externalSettings.font.italic.color))
+        configList.append(getConfigListEntry(_("Font color (Italic)"), externalSettings.font.italic.color))
         configList.append(getConfigListEntry(_("Font transparency (Italic)"), externalSettings.font.italic.alpha))
         configList.append(getConfigListEntry(_("Font type (Bold)"), externalSettings.font.bold.type))
         configList.append(getConfigListEntry(_("Font color (Bold)"), externalSettings.font.bold.color))
@@ -2725,17 +2732,6 @@ class SubsSetupEmbedded(BaseMenuScreen):
         configfile.save()
         self.close(reloadEmbeddedScreen)
 
-
-class SubsSetupGeneral(BaseMenuScreen):
-    def __init__(self, session, generalSettings):
-        BaseMenuScreen.__init__(self, session, _("General settings"))
-        self.generalSettings = generalSettings
-
-    def buildMenu(self):
-        self["config"].setList([
-            getConfigListEntry(_("Pause video on opening subtitles menu"), self.generalSettings.pauseVideoOnSubtitlesMenu),
-            getConfigListEntry(_("Encoding"), self.generalSettings.encodingsGroup),
-        ])
 
 
 def downloadMovieImages(details, title, releaseYear, imagesPath):

@@ -51,9 +51,11 @@ fi
 printf "Creating temporary file $PluginName-py.pot\n"
 find $findoptions ../plugin/ -name "*.py" -exec xgettext --no-wrap -L Python --from-code=UTF-8 -kpgettext:1c,2 -kN_ --add-comments="TRANSLATORS:" -d $PluginName -s -o $PluginName-py.pot {} \+
 $localgsed --in-place $PluginName-py.pot --expression=s/CHARSET/UTF-8/
+printf "Creating temporary file $PluginName-xml.pot\n"
+find $findoptions ../plugin/ -name "setup.xml" -exec python3 xml2po.py {} \+ > $PluginName-xml.pot
 printf "Creating: $PluginName.pot\n"
-msguniq --no-wrap --no-location -o $PluginName.pot $PluginName-py.pot
-rm $PluginName-py.pot
+cat $PluginName-py.pot $PluginName-xml.pot | msguniq -s --no-wrap --no-location -o $PluginName.pot -
+rm $PluginName-py.pot $PluginName-xml.pot
 
 # only the POT-Creation-Date changed: keep the old pot, po files stay untouched
 if [[ -f $PluginName.pot.bak ]]; then
